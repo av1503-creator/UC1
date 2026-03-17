@@ -98,4 +98,5 @@ public class UC7 {
         System.out.println("Displaying Banner for: " + message + "\n");
         printMessage(message, charMaps);
     }
+
 }
